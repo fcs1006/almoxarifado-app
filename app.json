@@ -37,6 +37,15 @@
     "web": {
       "favicon": "./assets/favicon.png"
     },
+    "updates": {
+      "url": "https://u.expo.dev/9012fcdb-76df-44e5-92f8-df44165c717d",
+      "enabled": true,
+      "checkAutomatically": "ON_LOAD",
+      "fallbackToCacheTimeout": 0
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
     "plugins": [
       [
         "expo-camera",
@@ -44,7 +53,8 @@
           "cameraPermission": "Necessário para escanear códigos de barras dos produtos."
         }
       ],
-      "expo-sqlite"
+      "expo-sqlite",
+      "expo-updates"
     ],
     "extra": {
       "eas": {
